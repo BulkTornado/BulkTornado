@@ -17,9 +17,14 @@
 
 ### 💭 Dev Quote
 
-
 <p align="center">
   be cool, be chill, that's all that matters :D
+</p>
+
+### 📈 Contribution Graph
+
+<p align="center">
+  <img width="100%" src="https://github-readme-activity-graph-gold-gamma.vercel.app/graph?username=bulktornado" alt="activity graph" />
 </p>
 
 ---
