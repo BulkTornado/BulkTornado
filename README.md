@@ -1,7 +1,31 @@
-## Hi there 👋
-Welcome to my Github profile.
+<p align="center">
+    <a href="https://github.com/BulkTornado">
+    Hello! I'm bulk
+    </a>
+</p>
 
-- You will see all of my full fledged projects here.
-- Some are short and simple, some are long :p
-- I mainly use Python, nothing else(ofc I learnt C++ basics :p).
-- How to reach me: Sorry, no loose strings I guess >.<
+<p align="center">
+  I do open source :)
+</p>
+
+### 📊 GitHub Stats
+
+<p align="center">
+  <img height="165" src="https://github-readme-stats-five-sigma-99.vercel.app/api?username=BulkTornado&show_icons=true&theme=tokyonight&title_color=2ea043&icon_color=2ea043&hide_border=true&bg_color=00000000&count_private=true" alt="stats">
+  <img height="165" src="https://github-readme-stats-five-sigma-99.vercel.app/api/top-langs/?username=BulkTornado&layout=compact&theme=tokyonight&title_color=2ea043&icon_color=2ea043&hide_border=true&bg_color=00000000&langs_count=8" alt="top langs">
+</p>
+
+### 💭 Dev Quote
+
+
+<p align="center">
+  be cool, be chill, that's all that matters :D
+</p>
+
+---
+
+<p align="center">
+  <i>From <a href="https://github.com/BulkTornado">
+    BulkTornado
+  </a></i>
+</p>
