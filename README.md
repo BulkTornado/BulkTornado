@@ -1,7 +1,8 @@
 <p align="center">
-    <a href="https://github.com/BulkTornado">
-    Hello! I'm bulk
-    </a>
+  Hello! I'm
+  <a href="https://github.com/BulkTornado">
+    bulk
+  </a>
 </p>
 
 <p align="center">
@@ -21,16 +22,12 @@
   be cool, be chill, that's all that matters :D
 </p>
 
-### 📈 Contribution Graph
-
-<p align="center">
-  <img width="100%" src="https://github-readme-activity-graph-gold-gamma.vercel.app/graph?username=bulktornado" alt="activity graph" />
-</p>
-
 ---
 
 <p align="center">
-  <i>From <a href="https://github.com/BulkTornado">
+  :star: <i>From 
+    <a href="https://github.com/BulkTornado">
     BulkTornado
-  </a></i>
+    </a>
+  </i>
 </p>
