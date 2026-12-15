@@ -3,7 +3,7 @@
   <a href="https://github.com/BulkTornado">
     bulk
   </a>
-  :face_savoring_food:
+  😋
 </p>
 
 [![GitHub Profile Summary](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=BulkTornado&theme=dracula)](https://github.com/BulkTornado)
