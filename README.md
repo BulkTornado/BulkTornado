@@ -3,7 +3,10 @@
   <a href="https://github.com/BulkTornado">
     bulk
   </a>
+  :face_savoring_food:
 </p>
+
+[![GitHub Profile Summary](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=BulkTornado&theme=dracula)](https://github.com/BulkTornado)
 
 <p align="center">
   I do open source :)
@@ -25,7 +28,7 @@
 ---
 
 <p align="center">
-  :star: <i>From 
+  <i>From 
     <a href="https://github.com/BulkTornado">
     BulkTornado
     </a>
