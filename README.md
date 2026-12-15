@@ -1,8 +1,12 @@
 <p align="center">
-    <a href="https://github.com/BulkTornado">
-    Hello! I'm bulk
-    </a>
+  Hello! I'm
+  <a href="https://github.com/BulkTornado">
+    bulk
+  </a>
+  😋
 </p>
+
+[![GitHub Profile Summary](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=BulkTornado&theme=dracula)](https://github.com/BulkTornado)
 
 <p align="center">
   I do open source :)
@@ -17,7 +21,6 @@
 
 ### 💭 Dev Quote
 
-
 <p align="center">
   be cool, be chill, that's all that matters :D
 </p>
@@ -25,7 +28,9 @@
 ---
 
 <p align="center">
-  <i>From <a href="https://github.com/BulkTornado">
+  <i>From 
+    <a href="https://github.com/BulkTornado">
     BulkTornado
-  </a></i>
+    </a>
+  </i>
 </p>
