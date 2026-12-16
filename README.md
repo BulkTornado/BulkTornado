@@ -4,6 +4,7 @@
     bulk
   </a>
   😋
+  <!-- Emoji from: https://www.webfx.com/tools/emoji-cheat-sheet/ -->
 </p>
 
 [![GitHub Profile Summary](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=BulkTornado&theme=dracula)](https://github.com/BulkTornado)
